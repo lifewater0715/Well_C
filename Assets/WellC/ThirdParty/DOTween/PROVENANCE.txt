@@ -1,0 +1,10 @@
+Official DOTween free runtime 1.3.045 (unmodified DLL and XML).
+Downloaded 2026-12-05 from https://dotween.demigiant.com/downloads/DOTween_1_3_045.zip
+ZIP SHA256: 32EBA5C48520A541775D00CB396E18975B83587BA79175DBB878D753725BA5D9
+License: https://dotween.demigiant.com/license.php
+The official DLL is automatically referenced by WellC.Unity.asmdef (overrideReferences is false).
+Official module bootstrap DOTweenModuleUtils.cs and its Physics/Physics2D source dependencies are included under Modules. These compile in Assembly-CSharp and support the DLL reflection bootstrap. No editor utilities are installed.
+Local module-only edits: ternary expressions replaced with equivalent if/else statements to follow project instructions. DLL, XML and original readme remain unmodified. Modified module sources are for use in this project; see LICENSE.txt for distribution terms.
+Original official ZIP source DOTweenModuleUtils.cs SHA256: 6A21FE7335A3626180E5C5342D8A19946DE647BA3666FDFC4713C84FDFCC4609
+Original official ZIP source DOTweenModulePhysics.cs SHA256: 26678B87B7FC1A56441910A12AEF1647558DC83FEB94604D588C4369C690FC81
+Original official ZIP source DOTweenModulePhysics2D.cs SHA256: 7F3DD38CB0AC650DE48028AC3D2600C4EA3AFB9452A4CCCCBD1D6FBF5B7DEB82

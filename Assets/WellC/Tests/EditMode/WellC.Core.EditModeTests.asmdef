@@ -1,0 +1,8 @@
+{
+  "name": "WellC.Core.EditModeTests",
+  "rootNamespace": "WellC.Tests",
+  "references": ["WellC.Core"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "noEngineReferences": true
+}
